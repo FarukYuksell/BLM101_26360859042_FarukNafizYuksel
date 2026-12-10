@@ -1,7 +1,7 @@
 # BLM101 Bilgisayar Mühendisliğine Giriş - Dönem Projesi
 
 ## Öğrenci Bilgileri
-* **Ad Soyad:** Faruk Nafiz Yüksel
+* **Ad Soyad:** Faruk Nafız Yüksel
 * **Öğrenci Numarası:** 26360859042
 * **Bölüm:** Bilgisayar Mühendisliği
 
